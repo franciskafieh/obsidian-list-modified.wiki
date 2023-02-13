@@ -55,3 +55,9 @@ Using the following exclusion settings: "Folder 00/Folder 00.00, Folder 20/"
 Files `A.md`, `D.md`, and `E.md` will not be added to your daily note.
 
 
+====
+if interval is 0, writing to file will only happen on modify event. for performance, it is recommended to use a value of 0 unless you would like a delay greater than 5-10 seconds. otherwise, there will be many unnecessary saves.
+
+data not created by this plugin under the specified heading will be deleted.
+
+
