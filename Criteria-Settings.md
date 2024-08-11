@@ -1,33 +1,14 @@
-# Criteria Settings
-TODO
+## Excluded tags
 
-## Ignored tags
+Disables a modified note from linking if it contains a certain tag. These tags can be anywhere in the note's content or frontmatter/properties.
 
-Disables a modified note from linking if it contains a certain tag.
-
-These tags will be recognized if they are in the note's content (#tag anywhere in your note)
-
-or in its frontmatter in the following formats:
-
-```yaml
----
-tags: ['#your', '#tags', '#here']
-
-# OR
-
-tags:
-    - '#your'
-    - '#tags'
-    - '#here'
----
-```
 ## Excluded Folders
 
 Disables a modified note from linking if it resides in a certain folder.
 
 These folders should be relative to your vault root directory.
 
-If my vault structure looks like this:
+If your vault structure were to look like this:
 
 ```
 Vault Folder (Root)
