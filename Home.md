@@ -4,7 +4,7 @@ Welcome to the obsidian-list-modified wiki!
 
 In Obsidian List Modified 3.0, the concept of **dividers** has been added. This means the old heading configurations will no longer work. This allows for more freedom as to where you want to put your modified lists and how you want to label them. See below for a comparison.
 
-![photo that compares the old heading format to the new divider format](https://github.com/franciskafieh/obsidian-list-modified/tree/master/.github/wiki/old-vs-new-format.jpg)
+![photo that compares the old heading format to the new divider format](https://github.com/franciskafieh/obsidian-list-modified/blob/master/.github/wiki/old-vs-new-format.jpg?raw=true)
 
 REMEMBER: Any content you put between a divider start and its `%% END %%` WILL be replaced with lists. Do not put anything in these areas.
 
