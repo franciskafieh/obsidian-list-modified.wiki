@@ -2,7 +2,7 @@ Welcome to the obsidian-list-modified wiki!
 
 ## Basic introduction to how the plugin works (breaking changes for 3.0)
 
-In Obsidian List Modified 3.0, the concept of **dividers** has been added. This means the old heading configurations will no longer work. This allows for more freedom as to where you want to put your modified lists and how you want to label them. See below for a comparison.
+Obsidian List Modified 3.0 introduced the concept of **dividers**. This means the old heading configurations will no longer work. This allows for more freedom as to where you want to put your modified lists and how you want to label them. See below for a comparison.
 
 ![photo that compares the old heading format to the new divider format](https://github.com/franciskafieh/obsidian-list-modified/blob/master/.github/wiki/old-vs-new-format.jpg?raw=true)
 
@@ -10,9 +10,10 @@ REMEMBER: Any content you put between a divider start and its `%% END %%` WILL b
 
 Divider lines (e.g. `%% LIST CREATED %%` and `%% END %%` will automatically be removed at the end of each time period (day/week/month), and can be hidden temporarily with a CSS snippet or by using preview mode.
 
+## Important
 Obsidian List Modified **will not work unless**:
 1. Your log note is present or should be auto-created depending on settings
-2. Your log note containers the necessary dividers or should be auto-created depending on settings
+2. Your log note containers the necessary dividers and their end tags, or dividers should be auto-created depending on settings
 
 ## Settings & Configuration
 
