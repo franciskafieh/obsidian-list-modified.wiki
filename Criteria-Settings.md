@@ -1,4 +1,4 @@
-## Excluded tags
+## Excluded Tags
 
 Disables a modified note from linking if it contains a certain tag. These tags can be anywhere in the note's content or frontmatter/properties.
 
