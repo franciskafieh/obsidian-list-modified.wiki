@@ -9,7 +9,7 @@ Here is a list of format templates you may use:
 - `[[ctime]]` => time a file was created, e.g. **3:07 PM** (time format configurable in settings)
 - `[[mtime]]` => time a file was last modified, e.g. **3:07 PM** (time format configurable in settings)
 
-You may also use templates from the frontmatter/properties of a file by prefixing the property with `f.`.
+**You may also use templates from the frontmatter/properties** of a file by prefixing the property with `f.`.
 
 E.g. if you have a custom property for your own ctime, use `[[f.ctime]]`. If you have a property called "done", use `[[f.done]]`.
 
