@@ -14,7 +14,7 @@ Divider lines (e.g. `%% LIST CREATED %%` and `%% END %%` **will automatically be
 ## Important
 Obsidian List Modified **will not work unless**:
 1. Your log note is present or should be auto-created depending on settings
-2. Your log note containers the necessary dividers and their end tags, or dividers should be auto-created depending on settings
+2. Your log note contains the necessary dividers and their end tags, or dividers should be auto-created depending on settings
 
 ## Settings & Configuration
 
