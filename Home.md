@@ -11,6 +11,11 @@ REMEMBER: Any content you put between a divider start and its `%% END %%` WILL b
 
 Divider lines (e.g. `%% LIST CREATED %%` and `%% END %%` **will automatically be removed at the end of each time period (day/week/month)**, and can be hidden temporarily with a CSS snippet or by using preview mode.
 
+## The concept of a "log note/daily note" in Obsidian List Modified
+- **A log note/daily note (interchangeable) is where Obsidian List Modified will place its dividers.**
+- By default, your log note is your Obsidian daily note using the built-in Daily Note plugin.
+- If you have the [Periodic Notes](https://github.com/liamcain/obsidian-periodic-notes) plugin installed, you can select whether to use your daily, weekly, or monthly note in the List Modified settings.
+
 ## Important
 Obsidian List Modified **will not work unless**:
 1. Your log note is present or should be auto-created depending on settings
