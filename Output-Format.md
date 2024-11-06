@@ -6,7 +6,7 @@ Here is a list of format templates you may use:
 - `[[link]]` => **\[\[[Link to Your Note]()\]\]**
 - `[[name]]` => **File Name**
 - `[[tags]]` => **#list, #of, #tags** (looks for tags in note content and properties/frontmatter)
-- `[[uri]]` => **[Note Name](obsidian://open?vault=Vault%20Name&file=Note%20Name)**
+- `[[uri]]` => **\[Note Name\]\(obsidian://open?vault=Vault%20Name&file=Note%20Name\)**
 - `[[ctime]]` => time a file was created, e.g. **3:07 PM** (time format configurable in settings)
 - `[[mtime]]` => time a file was last modified, e.g. **3:07 PM** (time format configurable in settings)
 
