@@ -1,3 +1,7 @@
+## Note
+
+Currently, when you make a change to these exclusions, existing tracked files will not become untracked until they are modified again. In other word, a note is only validated (checked to meet these criteria) when it is modified.
+
 ## Excluded Tags
 
 Disables a modified note from linking if it contains a certain tag. These tags can be anywhere in the note's content or frontmatter/properties.
